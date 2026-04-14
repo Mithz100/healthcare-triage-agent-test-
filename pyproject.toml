@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "health-triage"
+version = "0.1.0"
+description = "Health symptom triage agent (orchestration + tools)"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn[standard]>=0.32.0",
+  "pydantic>=2.0",
+  "pydantic-settings>=2.0",
+  "anthropic>=0.40.0",
+  "boto3>=1.35.0",
+  "botocore[crt]>=1.35.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["health_triage*"]
